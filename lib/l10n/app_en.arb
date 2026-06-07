@@ -1,0 +1,12 @@
+{
+  "@@locale": "en",
+  "appTitle": "Best Flutter Template",
+  "errorNetworkTimeout": "Network timeout occurred. Please try again.",
+  "errorDuplicate": "Duplicate item found.",
+  "errorServer": "A server error occurred.",
+  "errorUnauthorized": "You are unauthorized to perform this action.",
+  "errorUnknown": "An unknown error occurred.",
+  "savePlate": "Save Plate",
+  "name": "Name",
+  "price": "Price (LKR)"
+}
